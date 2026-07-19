@@ -12,3 +12,6 @@ __pycache__/
 # IDE/Editor
 .vscode/
 .idea/
+
+# Logs locales
+*.log
